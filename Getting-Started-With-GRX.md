@@ -6,6 +6,7 @@ ABI Code: See ABI.json file in repository
 
 Gold Reward are a great way to reward your members. GRX Token is an [ERC20](https://theethereum.wiki/w/index.php/ERC20_Token_Standard) compliant smart contract based on the ethereum network.
 
+## Gamification Functions
 Developers can interact with the GRX token contract using the ABI code provided in the repository. In addition to the default smart contract functions, the GRX token smart contract exposes the following **gamification functions**:
 
 ### reward(address _to, uint256 _value, bool locked, string data)
