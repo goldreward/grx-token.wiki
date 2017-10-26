@@ -1,6 +1,7 @@
 Follow GRX on [https://goldreward.io](https://goldreward.io)
 
 GRX Smart Contract Address: **0x219218f117DC9348b358b8471c55A073E5e0dA0b**
+
 ABI Code: See ABI.json file in repository
 
 Gold Reward are a great way to reward your members. GRX Token is an [ERC20](https://theethereum.wiki/w/index.php/ERC20_Token_Standard) compliant smart contract based on the ethereum network.
