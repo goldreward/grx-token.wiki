@@ -1,1 +1,2 @@
-Welcome to the grx-token wiki!
+Welcome to the GRX token wiki!
+
